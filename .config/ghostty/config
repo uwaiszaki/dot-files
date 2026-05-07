@@ -1,0 +1,13 @@
+theme = Catppuccin Mocha
+background-opacity = 0.9
+
+
+keybind = cmd+a=text:\x01
+keybind = cmd+h=unbind
+keybind = cmd+j=unbind
+keybind = cmd+k=unbind
+keybind = cmd+l=unbind
+keybind = cmd+h=esc:h
+keybind = cmd+j=esc:j
+keybind = cmd+k=esc:k
+keybind = cmd+l=esc:l
